@@ -1,0 +1,25 @@
+# Secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# Personal results stay on this computer
+data/email/*
+data/leads/*
+data/out/*
+!data/email/.gitkeep
+!data/leads/.gitkeep
+!data/out/.gitkeep
+# The one committed package is built from made-up sample jobs
+!data/out/job_package_sample-supply-co_*.md
+
+*.log
+.DS_Store

@@ -1,0 +1,11 @@
+[server]
+address = "localhost"
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+primaryColor = "#1F6B4F"
+
+[client]
+toolbarMode = "minimal"

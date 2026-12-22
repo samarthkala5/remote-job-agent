@@ -1,0 +1,39 @@
+# Edit this file to change what the agent looks for. No secrets here: those go in .env.
+
+# Which roles to collect. Titles are matched with these patterns (case-insensitive).
+roles:
+  technical_pm: 'associate product manager|\bapm\b|technical product manager|junior product manager|product manager|product (?:management )?intern'
+  product_engineer: 'product engineer|founding engineer'
+  applied_ai: '\b(?:ai|ml|genai|llm|nlp|machine learning)\b.*\b(?:engineer|developer)\b|applied (?:ai|ml|scientist)'
+  backend_python: 'back-?\s?end|python|software (?:engineer|developer)|full-?\s?stack|\bapi engineer\b'
+source_roles: [technical_pm, product_engineer, applied_ai, backend_python]
+
+sources:
+  boards: true              # Arbeitnow, Remotive, Jobicy
+  hacker_news: true         # this month's "Who is hiring" thread
+  rss:                      # any job feed with "Company: Role" titles
+    - https://weworkremotely.com/remote-jobs.rss
+max_per_board: 100
+
+# Words in a job's location that mean someone in India can apply.
+regions_ok: '\b(?:worldwide|world|anywhere|global(?:ly)?|international|india|apac|asia)\b'
+
+verdict:
+  apply_at: 50              # score needed for "apply"
+  consider_at: 35           # below this the fit is called low
+  max_years: 2              # posts asking for more years than this get a flag
+  skip_years: 4             # posts asking for this many years or more are skipped
+
+semantic: tfidf             # tfidf (no download) or sbert (pip install -r requirements-sbert.txt)
+
+contacts:
+  enabled: true
+  max_companies: 15         # how many top leads get a public contact lookup
+  pages: [/contact, /careers, /about, /team]
+
+email:
+  days: 14
+  max_messages: 200
+
+github_user: samarthkala5
+packages: 5                 # job packages made by run-all

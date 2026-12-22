@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Remote Job Agent
+Comment=Find and score remote jobs on this computer
+Exec=sh -c 'cd "$(dirname "$1")" && ./run_local.sh' sh %k
+Terminal=true
+Categories=Office;

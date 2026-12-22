@@ -1,0 +1,261 @@
+{
+  "name": "Samarth Kala",
+  "location": "India (Surat / Mumbai)",
+  "email": "samarthkala5@gmail.com",
+  "phone_env": "PROFILE_PHONE",
+  "linkedin": "https://www.linkedin.com/in/samarth-kala-298b16454",
+  "github": "https://github.com/samarthkala5",
+  "years_experience": 0,
+  "availability": {
+    "overlap": "4+ hours with US Eastern/Pacific or Central European working hours",
+    "graduates": "May/June 2027",
+    "hours_per_week_now": "[VERIFY: hours per week you can work before graduation]",
+    "full_time_from": "[VERIFY: full-time start month]"
+  },
+  "education": [
+    {
+      "school": "SVNIT Surat",
+      "degree": "B.Tech, Electronics and Communication Engineering",
+      "dates": "Aug 2023 - May/Jun 2027",
+      "grade": "CGPA 7.52/10"
+    },
+    {
+      "school": "Jai Hind College, Mumbai",
+      "degree": "XII (HSC)",
+      "dates": "2022",
+      "grade": "85.6%"
+    },
+    {
+      "school": "Green Lawns High School, Mumbai",
+      "degree": "X (ICSE)",
+      "dates": "2020",
+      "grade": "98.6%"
+    }
+  ],
+  "skills": [
+    "Python",
+    "C++",
+    "JavaScript",
+    "TypeScript",
+    "SQL",
+    "FastAPI",
+    "Node.js",
+    "Express.js",
+    "REST APIs",
+    "React",
+    "PostgreSQL",
+    "SQLite",
+    "Streamlit",
+    "GCP",
+    "pytest",
+    "Unit Testing",
+    "Git",
+    "GitHub Actions",
+    "CI/CD",
+    "Docker",
+    "ETL",
+    "Excel",
+    "Machine Learning",
+    "Embeddings",
+    "Information Retrieval",
+    "Web Scraping",
+    "Async Python",
+    "Product Requirements",
+    "Data Structures and Algorithms",
+    "Object-Oriented Programming"
+  ],
+  "facts": [
+    {
+      "id": "armor_etl",
+      "org": "Armor (Portal Ventures Pvt. Ltd.), Product Intern, May 2026 - Jul 2026",
+      "skills": [
+        "Python",
+        "ETL",
+        "Web Scraping"
+      ],
+      "text": "Built a Python ETL pipeline (Firecrawl, Notion APIs) for 10,000+ supplier leads. Review time fell from about 80-90 to 30-45 minutes per 100 suppliers.",
+      "say": "At Armor I built a Python pipeline over 10,000+ supplier leads. Review time per 100 suppliers went from about 80-90 minutes to 30-45."
+    },
+    {
+      "id": "armor_scoring",
+      "org": "Armor (Portal Ventures Pvt. Ltd.), Product Intern, May 2026 - Jul 2026",
+      "skills": [
+        "Python",
+        "Product Requirements"
+      ],
+      "text": "Turned a co-founder's criteria (MOQ under 10k, SKD specs) into deterministic vendor scoring using BIS registrations, certifications and digital footprint, for human review.",
+      "say": "At Armor I turned a co-founder's rules for picking suppliers into a scoring system the team could check by hand."
+    },
+    {
+      "id": "armor_cleaning",
+      "org": "Armor (Portal Ventures Pvt. Ltd.), Product Intern, May 2026 - Jul 2026",
+      "skills": [
+        "Python",
+        "ETL"
+      ],
+      "text": "Wrote deduplication and cleaning scripts that removed 4,500+ duplicates and filtered out 3,000+ inactive businesses.",
+      "say": "I wrote the cleaning scripts at Armor: 4,500+ duplicates and 3,000+ inactive businesses removed."
+    },
+    {
+      "id": "armor_outreach",
+      "org": "Armor (Portal Ventures Pvt. Ltd.), Product Intern, May 2026 - Jul 2026",
+      "skills": [],
+      "text": "Moved vendor outreach to one requirements message: 500+ responses from 2,000+ leads, 200 verified manufacturers, 2 orders placed.",
+      "say": "I also ran supplier outreach at Armor: 500+ replies from 2,000+ leads, and 2 orders placed."
+    },
+    {
+      "id": "runaya",
+      "org": "Runaya Pvt. Ltd., Innovation and Maintenance Intern, May 2024 - Jul 2024",
+      "skills": [
+        "Excel"
+      ],
+      "text": "Analyzed time-series energy-meter data in Excel across FRP and ARP units (10+ production lines), found load and idling losses and recommended fixes.",
+      "say": "At Runaya I went through energy-meter data from 10+ production lines and found where power was being wasted."
+    },
+    {
+      "id": "prioritizer_ranking",
+      "org": "AI Job Application Prioritizer",
+      "url": "https://github.com/samarthkala5/ai-job-application-prioritizer",
+      "live": "https://job-application-prioritizer.streamlit.app/",
+      "skills": [
+        "Python",
+        "Embeddings",
+        "Information Retrieval",
+        "Machine Learning"
+      ],
+      "text": "Hybrid job ranking: TF-IDF dedupe and top-100 recall, SBERT meaning match, 100-skill ontology and fixed weights. On 150 labeled pairs, rank fusion scored NDCG@10 0.746 against 0.647 for TF-IDF.",
+      "say": "I built a job ranker and tested it on 150 labeled pairs. The best method scored 0.746 NDCG@10, against 0.647 for plain keyword matching."
+    },
+    {
+      "id": "prioritizer_app",
+      "org": "AI Job Application Prioritizer",
+      "url": "https://github.com/samarthkala5/ai-job-application-prioritizer",
+      "live": "https://job-application-prioritizer.streamlit.app/",
+      "skills": [
+        "Python",
+        "Streamlit",
+        "Docker",
+        "GitHub Actions",
+        "CI/CD",
+        "pytest",
+        "Unit Testing"
+      ],
+      "text": "Live Streamlit app on three job boards with PDF/DOCX parsing, history, CSV tracker, JSON command line mode, Docker, CI and 80+ pytest tests.",
+      "say": "My job ranking app is live, reads listings from three job boards, and has 80+ tests running in CI."
+    },
+    {
+      "id": "agensi",
+      "org": "Agensi packages (Lite and Pro)",
+      "url": "https://www.agensi.io/skills/job-match-cli-skill-gap-analyzer",
+      "skills": [
+        "Python"
+      ],
+      "text": "Packaged the ranker as SKILL.md packages for coding assistants: Lite (3 scripts) and Pro (5 scripts, with tracker.json memory and tailor_brief.py, which only uses facts found in the resume).",
+      "say": "I packaged the ranker so Claude Code, Cursor or Codex can run it. The resume script only uses facts it finds in the resume."
+    },
+    {
+      "id": "orderbook_backend",
+      "org": "Crypto Order Book Liquidity Monitor",
+      "url": "https://github.com/samarthkala5/orderbook-liquidity-monitor",
+      "live": "https://orderbook-liquidity-monitor.onrender.com",
+      "skills": [
+        "Python",
+        "FastAPI",
+        "Async Python",
+        "REST APIs",
+        "SQLite",
+        "SQL"
+      ],
+      "text": "Async FastAPI service that polls 6 Binance and Coinbase order books every 10 seconds, stores 1,000+ snapshots in SQLite WAL and serves 5 REST endpoints with a Chart.js dashboard.",
+      "say": "I run a live FastAPI service that polls 6 order books every 10 seconds and serves 5 REST endpoints."
+    },
+    {
+      "id": "orderbook_quality",
+      "org": "Crypto Order Book Liquidity Monitor",
+      "url": "https://github.com/samarthkala5/orderbook-liquidity-monitor",
+      "live": "https://orderbook-liquidity-monitor.onrender.com",
+      "skills": [
+        "pytest",
+        "Unit Testing",
+        "Docker",
+        "GitHub Actions",
+        "CI/CD"
+      ],
+      "text": "85+ pytest tests, CI and Docker. 99.8% poll success on Render (successful polls, not uptime). Found and fixed a production 500.",
+      "say": "My order book service has 85+ tests and 99.8% poll success. I also found and fixed a production 500 in it."
+    },
+    {
+      "id": "orderbook_prd",
+      "org": "Crypto Order Book Liquidity Monitor",
+      "url": "https://github.com/samarthkala5/orderbook-liquidity-monitor",
+      "live": "https://orderbook-liquidity-monitor.onrender.com",
+      "skills": [
+        "Product Requirements"
+      ],
+      "text": "Wrote the PRD with user journeys, metric definitions and acceptance criteria, then checked the build against it with tests.",
+      "say": "For my order book monitor I wrote the PRD, then built it and tested it against the acceptance criteria."
+    }
+  ],
+  "lanes": {
+    "technical_pm": {
+      "label": "Technical / Associate PM",
+      "headline": "Technical product builder | Wrote the PRD, then shipped the service | Python, FastAPI, SQL | ECE, SVNIT 2027",
+      "facts": [
+        "orderbook_prd",
+        "armor_scoring",
+        "armor_etl",
+        "prioritizer_ranking"
+      ]
+    },
+    "product_engineer": {
+      "label": "Product Engineer",
+      "headline": "Product engineer | 2 live Python apps, 165+ tests | PRD to production | ECE, SVNIT 2027",
+      "facts": [
+        "orderbook_prd",
+        "prioritizer_app",
+        "orderbook_backend",
+        "armor_etl"
+      ]
+    },
+    "applied_ai": {
+      "label": "Applied AI / ML Engineer",
+      "headline": "Applied AI engineer | Job ranking tested on 150 labeled pairs, NDCG@10 0.746 | Python, SBERT | ECE, SVNIT 2027",
+      "facts": [
+        "prioritizer_ranking",
+        "agensi",
+        "prioritizer_app",
+        "armor_etl"
+      ]
+    },
+    "backend_python": {
+      "label": "Backend / Python Engineer",
+      "headline": "Python backend engineer | Async FastAPI service, 85+ tests, 99.8% poll success | SQL, Docker | ECE, SVNIT 2027",
+      "facts": [
+        "orderbook_backend",
+        "orderbook_quality",
+        "armor_etl",
+        "prioritizer_app"
+      ]
+    },
+    "data_etl": {
+      "label": "Data / ETL Engineer",
+      "headline": "Python data pipelines | 10,000+ supplier leads cleaned and scored | ETL, SQL | ECE, SVNIT 2027",
+      "facts": [
+        "armor_etl",
+        "armor_cleaning",
+        "armor_scoring",
+        "orderbook_backend"
+      ]
+    },
+    "agent_devtools": {
+      "label": "AI Agent / DevTools Engineer",
+      "headline": "Developer tools in Python | Packaged a job ranker for Claude Code, Cursor and Codex | ECE, SVNIT 2027",
+      "facts": [
+        "agensi",
+        "prioritizer_ranking",
+        "orderbook_quality",
+        "armor_etl"
+      ]
+    }
+  }
+}

@@ -1,0 +1,14 @@
+From: LinkedIn Job Alerts <jobalerts-noreply@linkedin.com>
+To: someone@example.com
+Subject: 3 new jobs for "python developer"
+Date: Mon, 21 Dec 2026 08:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+
+<html><head><style>.x{color:red}</style></head><body>
+<table><tr><td><a href="https://www.linkedin.com/comm/jobs/view/1111?midToken=SAMPLETOKEN&amp;otpToken=SAMPLEOTP">Junior Python Developer</a></td></tr>
+<tr><td>Sample Supply Co &middot; India (Remote)</td></tr>
+<tr><td><a href="https://www.linkedin.com/comm/jobs/view/2222?midToken=SAMPLETOKEN">Senior Backend Engineer</a></td></tr>
+<tr><td>Bigname Example &middot; Bengaluru (On-site)</td></tr>
+<tr><td><a href="https://www.linkedin.com/comm/jobs/view/3333?x=1">Store Cashier</a></td></tr>
+<tr><td><a href="https://www.linkedin.com/help?x=1">Unsubscribe</a></td></tr></table></body></html>

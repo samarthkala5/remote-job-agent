@@ -1,0 +1,6 @@
+Title: Associate Product Manager, API
+Company: Sample Supply Co
+Location: Remote, worldwide
+
+You will write PRDs with acceptance criteria, talk to users in user interviews and check results with SQL and Python.
+You should be comfortable with Kubernetes. We need 4 hours of overlap with CET.

@@ -1,0 +1,33 @@
+[
+ {
+  "name": "sample-good-repo",
+  "description": "A sample repo that has everything",
+  "homepage": "https://sample.example.com",
+  "language": "Python",
+  "license": "MIT",
+  "topics": [
+   "python"
+  ],
+  "readme": "# Sample good repo\n\n[![CI](https://github.com/x/y/actions/workflows/ci.yml/badge.svg)](x)\n\nA made-up README used in tests. It ranks things with embeddings and machine learning, measures NDCG and serves the result with FastAPI REST APIs. More text. More text. More text. More text. More text. More text. More text. More text. More text. More text. More text. More text. More text. More text. More text. More text. More text. More text. More text. More text. \n\n![Screenshot](docs/shot.png)\n\n## Quickstart\n\npip install\n\n## Usage\n\nrun\n\n## Architecture\n\nparts\n\n## Results\n\n0.5\n\n## Limits\n\nnone\n",
+  "files": [
+   "tests/test_a.py",
+   ".github/workflows/ci.yml",
+   "requirements.txt"
+  ]
+ },
+ {
+  "name": "sample-empty-repo",
+  "description": "",
+  "homepage": "",
+  "language": "Python",
+  "license": "",
+  "topics": [],
+  "readme": "",
+  "files": [
+   "src/main.py",
+   "requirements.txt",
+   "tests/test_b.py",
+   ".github/workflows/test.yml"
+  ]
+ }
+]

@@ -1,0 +1,122 @@
+[
+ {
+  "id": "sample:1",
+  "source": "remotive",
+  "title": "Junior Python Backend Engineer",
+  "company": "Sample Supply Co",
+  "location_text": "Worldwide",
+  "remote": true,
+  "description_text": "We build sourcing software for small retailers. Our data comes from supplier websites and it is messy. You will write Python services with FastAPI and PostgreSQL, add pytest tests, build ETL jobs and ship with Docker and CI/CD. You need 4 hours of overlap with EST. 0-1 years of experience is fine. Write to careers@sample-supply.example.com.",
+  "url": "https://jobs.example.com/1",
+  "apply_url": "",
+  "posted_at": "2026-12-20",
+  "links": [
+   "https://sample-supply.example.com/about"
+  ]
+ },
+ {
+  "id": "sample:2",
+  "source": "remotive",
+  "title": "Applied AI Engineer",
+  "company": "Example Search Labs",
+  "location_text": "Anywhere",
+  "remote": true,
+  "description_text": "Improve our search ranking. You will work with Python, embeddings, semantic search and LLMs, measure NDCG, and run A/B testing. 1+ years of experience.",
+  "url": "https://jobs.example.com/2",
+  "apply_url": "",
+  "posted_at": "2026-12-20",
+  "links": []
+ },
+ {
+  "id": "sample:3",
+  "source": "remotive",
+  "title": "Associate Product Manager",
+  "company": "Placeholder Pay",
+  "location_text": "",
+  "remote": true,
+  "description_text": "Remote role. Write PRDs with acceptance criteria, run user interviews, own the roadmap for our API, and use SQL to check results.",
+  "url": "https://jobs.example.com/3",
+  "apply_url": "",
+  "posted_at": "2026-12-20",
+  "links": []
+ },
+ {
+  "id": "sample:4",
+  "source": "hacker_news",
+  "title": "Product Engineer",
+  "company": "Demo Desk",
+  "location_text": "Remote",
+  "remote": true,
+  "description_text": "Fully remote team. React, TypeScript, Python and REST APIs. You talk to customers and ship every week.",
+  "url": "https://jobs.example.com/4",
+  "apply_url": "",
+  "posted_at": "2026-12-20",
+  "links": [],
+  "poster": "sample_founder"
+ },
+ {
+  "id": "sample:5",
+  "source": "remotive",
+  "title": "Senior Backend Engineer",
+  "company": "Bigname Example",
+  "location_text": "USA",
+  "remote": true,
+  "description_text": "Python and AWS. 6+ years of experience. Must be based in the United States.",
+  "url": "https://jobs.example.com/5",
+  "apply_url": "",
+  "posted_at": "2026-12-20",
+  "links": []
+ },
+ {
+  "id": "sample:6",
+  "source": "arbeitnow",
+  "title": "Python Developer",
+  "company": "Office Example GmbH",
+  "location_text": "Berlin",
+  "remote": false,
+  "description_text": "Python and Django. On-site in our Berlin office.",
+  "url": "https://jobs.example.com/6",
+  "apply_url": "",
+  "posted_at": "2026-12-20",
+  "links": []
+ },
+ {
+  "id": "sample:7",
+  "source": "remotive",
+  "title": "Python Developer",
+  "company": "Task Example",
+  "location_text": "Worldwide",
+  "remote": true,
+  "description_text": "Python work from home, fully remote. Contact us on Telegram and pay a small training fee.",
+  "url": "https://jobs.example.com/7",
+  "apply_url": "",
+  "posted_at": "2026-12-20",
+  "links": []
+ },
+ {
+  "id": "sample:8",
+  "source": "remotive",
+  "title": "Account Executive",
+  "company": "Sample Supply Co",
+  "location_text": "Worldwide",
+  "remote": true,
+  "description_text": "Sell our software.",
+  "url": "https://jobs.example.com/8",
+  "apply_url": "",
+  "posted_at": "2026-12-20",
+  "links": []
+ },
+ {
+  "id": "sample:9",
+  "source": "remotive",
+  "title": "Junior Python Backend Engineer",
+  "company": "Sample Supply Co.",
+  "location_text": "Worldwide",
+  "remote": true,
+  "description_text": "Duplicate of the first job.",
+  "url": "https://jobs.example.com/9",
+  "apply_url": "",
+  "posted_at": "2026-12-20",
+  "links": []
+ }
+]
