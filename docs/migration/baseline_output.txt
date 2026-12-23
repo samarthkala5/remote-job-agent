@@ -1,0 +1,22 @@
+$ ruff check .
+All checks passed!
+exit 0
+$ ruff format --check .
+40 files already formatted
+exit 0
+$ python -m pytest -q
+........................................................................ [ 94%]
+....                                                                     [100%]
+76 passed in 38.65s
+exit 0
+$ python cli.py run-all --offline
+Leads...
+  7 jobs in your roles, 5 worth a look. leads_20261223_offline.csv
+Market numbers...
+  market_snapshot_offline.md
+GitHub audit...
+  2 repos. github_audit_offline.md
+Email...
+  3 jobs in 3 emails. email_matches_20261223_offline.csv
+Summary: ./data/out/run_summary_20261223_offline.md
+exit 0
