@@ -8,10 +8,13 @@ A source that fails is skipped and named in the result.
 
 from __future__ import annotations
 
+import hashlib
 import html
 import json
 import re
+import time
 from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
 from typing import Any
 from urllib.request import Request, urlopen
 from xml.etree import ElementTree
@@ -22,6 +25,10 @@ JOBICY = "https://jobicy.com/api/v2/remote-jobs"
 HN_SEARCH = "https://hn.algolia.com/api/v1/search_by_date"
 HEADERS = {"User-Agent": "remote-job-agent/1.0"}
 NOT_LISTED = "Company not listed"
+# Limits the boards publish: Remotive 4 fetches a day, Jobicy one an hour.
+MIN_INTERVAL = {REMOTIVE: 6 * 3600, JOBICY: 3600}
+# data/leads/ is gitignored.
+CACHE_DIR = Path(__file__).resolve().parents[1] / "data" / "leads" / ".cache"
 
 _ROLE_NOUN = re.compile(
     r"\b(?:engineers?|developers?|programmers?|scientists?|analysts?|designers?|"
@@ -83,8 +90,17 @@ def links_in(raw: str) -> list[str]:
 
 
 def _read(url: str, timeout: float) -> bytes:
+    """Fetch a URL. Limited boards are answered from disk until their interval passes."""
+    wait = next((s for base, s in MIN_INTERVAL.items() if url.startswith(base)), 0)
+    cached = CACHE_DIR / hashlib.sha256(url.encode()).hexdigest() if wait else None
+    if cached and cached.exists() and time.time() - cached.stat().st_mtime < wait:
+        return cached.read_bytes()
     with urlopen(Request(url, headers=HEADERS), timeout=timeout) as resp:
-        return resp.read(20_000_000)
+        data = resp.read(20_000_000)
+    if cached:
+        cached.parent.mkdir(parents=True, exist_ok=True)
+        cached.write_bytes(data)
+    return data
 
 
 def _get(url: str, timeout: float) -> dict[str, Any]:

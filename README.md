@@ -204,7 +204,7 @@ The browser tests need `npx playwright install chromium` once. On the sample dat
 - Flags come from word patterns and will miss some limits. Read the post before you apply.
 - Some job pages need a browser or block automated reading. Paste the text for those.
 - The skill list is English and mostly technical.
-- Nothing limits how often you fetch. Remotive asks for at most 4 fetches a day and Jobicy for at most one an hour, so do not press Run again and again.
+- Remotive and Jobicy are fetched at most once every 6 hours and once an hour. Runs in between reuse the saved response in `data/leads/.cache`.
 - The React UI has no login. Any program running under your account can call it, as with Streamlit.
 - The desktop app is not packaged or signed, and still needs Python and Node installed.
 - The tracker keeps each value on one line, and it does not sync with any other tracker.
