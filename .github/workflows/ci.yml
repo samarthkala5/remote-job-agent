@@ -21,3 +21,48 @@ jobs:
       - run: ruff check . && ruff format --check .
       - run: python -m pytest -q
       - run: python cli.py run-all --offline
+
+  web:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: requirements*.txt
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+      - run: pip install -r requirements-dev.txt
+      - run: npm ci
+      - run: npm run build
+      - run: npm run typecheck
+      - run: npm test
+      - run: npx playwright install --with-deps chromium
+      - run: npm run test:e2e
+      - name: Desktop app test
+        run: |
+          sudo apt-get install -y -q xvfb
+          # Ubuntu 24.04 blocks the user namespaces the Chromium sandbox needs.
+          sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
+          npx install-electron
+          xvfb-run --auto-servernum npm run test:desktop
+
+  docker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -t remote-job-agent .
+      - name: Offline run in the container
+        run: |
+          docker run -d --name rja -p 127.0.0.1:4300:4300 remote-job-agent
+          for i in $(seq 1 60); do curl -sf http://127.0.0.1:4300/health && break; sleep 1; done
+          curl -sf -X POST -H 'Content-Type: application/json' -d '{"kind":"run_all","offline":true}' \
+            http://127.0.0.1:4300/api/run > run.json
+          python3 -c 'import json; r=json.load(open("run.json")); assert len(r["leads"])==7 and len(r["packages"])==5, r["notes"]'
+          curl -sf http://127.0.0.1:4300/ | grep -q 'id="root"'
+          test "$(curl -s -o /dev/null -w '%{http_code}' -H 'Host: evil.example.com' http://127.0.0.1:4300/api/meta)" = 403
+      - if: failure()
+        run: docker logs rja || true

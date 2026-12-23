@@ -1,0 +1,18 @@
+# Secrets and personal results never go into an image.
+.env
+.env.*
+.streamlit/secrets.toml
+data/email/*
+data/leads/*
+data/out/*
+data/tracker*
+results
+
+.git
+.venv
+**/node_modules
+**/dist
+**/test-results
+**/__pycache__
+.pytest_cache
+.ruff_cache
