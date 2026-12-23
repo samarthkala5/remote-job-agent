@@ -85,6 +85,12 @@ def test_run_all_email_and_history(api):
     assert status == 200 and "Email draft (not sent)" in one["content"]
 
 
+def test_saved_csv_is_returned_unchanged(api):
+    ref = api("POST", "/run", {"kind": "leads", "offline": True})[1]["files"][0]
+    content = api("GET", f"/history/file?id={ref['id']}")[1]["content"]
+    assert content.encode() == (api.data / ref["id"]).read_bytes() and "\r\n" in content
+
+
 @pytest.mark.parametrize("kind", ["github", "research"])
 def test_documents(api, kind):
     status, body = api("POST", "/run", {"kind": kind, "offline": True})

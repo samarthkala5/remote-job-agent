@@ -133,10 +133,8 @@ class Service:
     def file(self, query: dict[str, Any]) -> dict[str, Any]:
         for ref in views.history(self.data):  # only listed files can be read
             if ref["id"] == query.get("id"):
-                return {
-                    **ref,
-                    "content": (self.data / ref["id"]).read_text(encoding="utf-8", errors="replace"),
-                }
+                # Bytes, not text mode, so a downloaded CSV keeps its line endings.
+                return {**ref, "content": (self.data / ref["id"]).read_bytes().decode("utf-8", "replace")}
         raise tracker.NotFound("No saved result has that name.")
 
     # Sample runs keep their own tracker, so made-up jobs never mix with real ones.

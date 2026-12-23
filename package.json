@@ -7,13 +7,15 @@
   },
   "workspaces": [
     "packages/shared-types",
-    "services/bff"
+    "services/bff",
+    "frontend-react"
   ],
   "scripts": {
     "build": "npm run build --workspaces --if-present",
     "typecheck": "npm run typecheck --workspaces --if-present",
     "test": "npm run test --workspaces --if-present",
-    "start": "npm run start -w @rja/bff"
+    "start": "npm run start -w @rja/bff",
+    "test:e2e": "npm run test:e2e -w @rja/web"
   },
   "devDependencies": {
     "@types/express": "^5.0.6",
