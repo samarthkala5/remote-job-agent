@@ -15,6 +15,7 @@ __pycache__/
 data/email/*
 data/leads/*
 data/out/*
+data/tracker*
 !data/email/.gitkeep
 !data/leads/.gitkeep
 !data/out/.gitkeep
@@ -23,3 +24,13 @@ data/out/*
 
 *.log
 .DS_Store
+
+# Node
+node_modules/
+dist/
+test-results/
+playwright-report/
+*.tsbuildinfo
+
+# Results written by the container
+results/

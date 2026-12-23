@@ -22,4 +22,11 @@ if [ ! -f .venv/.installed ] || [ requirements.txt -nt .venv/.installed ]; then
   touch .venv/.installed
 fi
 [ -f .env ] || { cp .env.example .env && chmod 600 .env; }
+# RJA_UI=react starts the React UI instead. Streamlit is the default.
+if [ "${RJA_UI:-streamlit}" = "react" ]; then
+  command -v npm >/dev/null || { echo "The React UI needs Node 22.12 or newer. Unset RJA_UI for Streamlit."; exit 1; }
+  [ node_modules/.package-lock.json -nt package-lock.json ] || npm ci
+  npm run build
+  exec npm start
+fi
 exec .venv/bin/python -m streamlit run app.py "$@"

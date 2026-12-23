@@ -1,0 +1,31 @@
+{
+  "name": "remote-job-agent-web",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "workspaces": [
+    "packages/shared-types",
+    "services/bff",
+    "frontend-react",
+    "desktop"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present",
+    "start": "npm run start -w @rja/bff",
+    "test:e2e": "npm run test:e2e -w @rja/web",
+    "desktop": "npm run build && npm start -w @rja/desktop",
+    "test:desktop": "npm run test:e2e -w @rja/desktop"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^22.20.8",
+    "@types/supertest": "^7.2.1",
+    "supertest": "^7.3.2",
+    "typescript": "~5.9.3",
+    "vitest": "^5.1.2"
+  }
+}

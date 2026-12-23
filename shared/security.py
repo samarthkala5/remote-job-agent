@@ -28,13 +28,13 @@ SECRET_PATTERNS = {
     # Same line only, and a plain value: `token = token.strip()` is code, not a secret.
     "password": re.compile(
         r"""(?im)^[ \t]*["']?(?:\w*(?:PASS(?:WORD)?|SECRET|TOKEN|API_KEY))["']?[ \t]*[=:][ \t]*"""
-        r"""["']?(?!os\.|env|\$|\{|None|str\b|\[)[^\s"'#()]{6,}(?=[\s"',]|$)"""
+        r"""["']?(?!os\.|env|\$|\{|None|str\b|string\b|\[)[^\s"'#()]{6,}(?=[\s"',]|$)"""
     ),
     "Gmail app password": re.compile(r"(?<![a-z] )\b(?:[a-z]{4} ){3}[a-z]{4}\b(?=\s*[\"'\n])"),
 }
 _BLOCKED_FILES = re.compile(
     r"(^|/)(\.env(?!\.example$)(\..*)?|secrets\.toml)$|\.log$|^data/email/(?!\.gitkeep$)"
-    r"|^data/leads/(?!\.gitkeep$)|(?<!tests/fixtures/eml/)(?<=/)[^/]+\.mbox$"
+    r"|^data/leads/(?!\.gitkeep$)|^data/tracker|(?<!tests/fixtures/eml/)(?<=/)[^/]+\.mbox$"
 )
 
 

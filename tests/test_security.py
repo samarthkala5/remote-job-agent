@@ -38,6 +38,11 @@ def test_ignores_normal_text(text):
     assert not scan_text(text)
 
 
+def test_type_annotations_are_not_secrets():
+    assert scan_text("  token: string;\n  password: str\n") == []
+    assert "password" in scan_text("  token: " + "stringsecret99")
+
+
 def test_redact_hides_address_and_token():
     out = redact(f"login failed for me@example.com {TOKEN}")
     assert "me@example.com" not in out and TOKEN not in out
@@ -52,6 +57,7 @@ def test_scan_staged_blocks_env_mail_and_leads(tmp_path, monkeypatch):
         "data/leads/leads_1.csv",
         "data/email/m.md",
         "data/leads/.gitkeep",
+        "data/tracker.csv",
         "ok.py",
     ):
         path = tmp_path / name
@@ -64,6 +70,7 @@ def test_scan_staged_blocks_env_mail_and_leads(tmp_path, monkeypatch):
         ".env",
         "data/leads/leads_1.csv",
         "data/email/m.md",
+        "data/tracker.csv",
         "bad.txt",
     }
     assert TOKEN not in " ".join(problems)
