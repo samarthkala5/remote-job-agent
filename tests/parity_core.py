@@ -11,8 +11,8 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from agents import email_matcher, lead_sourcer
-from shared.io_utils import load_config, load_profile
+from agents import email_matcher, jd_matcher, lead_sourcer
+from shared.io_utils import FIXTURES, load_config, load_profile
 
 KEYS = ("title", "company", "score", "verdict", "matched_skills", "missing_skills", "flags", "parts")
 
@@ -30,6 +30,8 @@ def main():
     with tempfile.TemporaryDirectory() as out:
         leads = lead_sourcer.run(profile, config, offline=True, out=Path(out))
         mail = email_matcher.run(profile, config, offline=True, out=Path(out))
+        text = (FIXTURES / "jd.txt").read_text(encoding="utf-8")
+        jd = jd_matcher.run(jd_matcher.load_jd("", text), profile, config, out=Path(out))
         print(
             json.dumps(
                 {
@@ -37,6 +39,8 @@ def main():
                     "email": [row(j) for j in mail["matches"]],
                     "leads_csv": leads["csv"].read_bytes().decode(),
                     "email_csv": mail["csv"].read_bytes().decode(),
+                    "jd": row(jd["job"]),
+                    "jd_documents": [jd[k].read_bytes().decode() for k in ("fit", "linkedin", "resume")],
                 }
             )
         )
